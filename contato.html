@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entre em contato com a equipe do Aprenda Libras para dúvidas, sugestões ou suporte.">
+    <title>Contato - Aprenda Libras</title>
+    <link rel="stylesheet" href="contato.css">
+</head>
+<body>
+    <header>
+        <h1>Aprenda Libras</h1>
+        <p>Entre em contato conosco</p>
+    </header>
+
+    <div class="container">
+        <section class="contact-info">
+            <h2>Fale Conosco</h2>
+            <p>Email: <a href="mailto:contato@aprendalibras.com.br">contato@aprendalibras.com.br</a></p>
+            <p>Telefone: (11) 1234-5678</p>
+            <p>Endereço: Rua da Acessibilidade, 123, São Paulo, SP</p>
+            <div class="social-links">
+                <a href="https://facebook.com/aprendalibras" target="_blank">Facebook</a>
+                <a href="https://instagram.com/aprendalibras" target="_blank">Instagram</a>
+                <a href="https://youtube.com/aprendalibras" target="_blank">YouTube</a>
+            </div>
+        </section>
+
+        <section class="contact-form">
+            <h2>Envie sua Mensagem</h2>
+            <form action="/enviar" method="post">
+                <div class="form-group">
+                    <label for="name">Nome:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensagem:</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <p>Aprenda Libras.</p>
+    </footer>
